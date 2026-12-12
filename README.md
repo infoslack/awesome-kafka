@@ -123,6 +123,8 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 - [Logit.io](https://logit.io/sources/configure/kafka) - Logit.io allows you to send logs and metrics from Kafka for centralised monitoring, alerting and analysis.
 - [Zilla](https://github.com/aklivity/zilla) - An API gateway built for event-driven architectures and streaming that supports standard protocols such as HTTP, SSE, gRPC, MQTT, and the native Kafka protocol.
 - [spring-boot-starter-kafka-ops](https://github.com/AhmedSarie/spring-boot-starter-kafka-ops) - Spring Boot starter with embedded web console and REST API for Kafka message operations — browse, retry, correct, and DLT routing.
+- [Rahdar](https://github.com/sudoitir/rahdar) - Operations console for Apache Kafka, RabbitMQ and ActiveMQ Artemis clusters, with consumer lag shown as an estimate, previews before destructive actions and an approval gate for people and AI assistants.
+- [OpenBroker](https://github.com/sudoitir/openbroker) - Framework-free Java API with JDBC-style drivers to inspect and operate Apache Kafka, RabbitMQ and ActiveMQ Artemis, each proven by a conformance kit against a real broker.
 
 - https://github.com/Microsoft/Availability-Monitor-for-Kafka
 - https://github.com/linkedin/Burrow
