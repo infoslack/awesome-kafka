@@ -155,6 +155,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 - [Keploy](https://github.com/keploy/keploy) - Records Kafka producer and consumer traffic as mocks for API and integration tests.
 - [Timeplus Proton](https://github.com/timeplus-io/proton) - Streaming SQL engine in a single C++ binary that queries Kafka topics directly with SQL (windows, joins, materialized views) and writes results back to Kafka or ClickHouse; no JVM required.
 - [bus](https://github.com/korableg/bus) - Go event bus framework for Kafka with protobuf-typed producers and consumer groups, retries, batch handlers and automatic offset commits.
+- [Alginte](https://www.alginte.com) - Self-hosted Kafka console with a visual Kafka Streams builder and SQL over topics. Proprietary, free Community edition
 
 ## Docker Compose
 - [Kafka Cluster Kraft Mode - DockerCompose](https://github.com/minhhungit/kafka-kraft-cluster-docker-compose) - Workable kafka cluster with kraft mode using docker-compose
