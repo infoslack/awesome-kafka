@@ -148,6 +148,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 - [klag](https://github.com/closeup1202/klag) - CLI tool to diagnose why Kafka consumer lag is growing   
 - [Kzmlabs StateFun Actors](https://github.com/kzmlabs/flink-statefun) - Stateful actor framework on Apache Flink with first-class Kafka I/O — exactly-once delivery, durable per-key state, and a programming model where each Kafka key becomes an addressable function with its own persisted state.
 - [OLake](https://github.com/datazip-inc/olake) - Open-source Kafka to Apache Iceberg sink with checkpointed, parallel consumption, alongside CDC from Postgres, MySQL, MongoDB, Oracle and SQL Server. Written in Go.
+- [KafScale](https://github.com/KafScale/platform) - Apache 2.0 Kafka-compatible platform with stateless brokers that store data in S3, run by a Kubernetes operator.
 
 ## Docker Compose
 - [Kafka Cluster Kraft Mode - DockerCompose](https://github.com/minhhungit/kafka-kraft-cluster-docker-compose) - Workable kafka cluster with kraft mode using docker-compose
