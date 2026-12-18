@@ -64,6 +64,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
     * https://jaehyeon.me/blog/2023-07-20-kafka-development-with-docker-part-11/ - Part 11 Kafka Authorization
 
   </details>
+
 - https://dev.to/kodkodmx/transactional-outbox-idempotent-kafka-consumers-in-spring-boot-4-4np3 - Transactional outbox + idempotent Kafka consumers in Spring Boot 4
 - https://app.tbx.ai/tutorials/streaming-systems/delivery-semantics - Delivery Semantics: at-most-once, at-least-once and exactly-once (acks, idempotent producers, offset commits)
 
@@ -154,7 +155,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 - [Klag](https://github.com/themoah/klag) Fast and lightweight Kafka lag exporter, supports OTLP, Prometheus, Datadog and others.
 - [klag](https://github.com/closeup1202/klag) - CLI tool to diagnose why Kafka consumer lag is growing   
 - [Kzmlabs StateFun Actors](https://github.com/kzmlabs/flink-statefun) - Stateful actor framework on Apache Flink with first-class Kafka I/O — exactly-once delivery, durable per-key state, and a programming model where each Kafka key becomes an addressable function with its own persisted state.
-- [OLake](https://github.com/datazip-inc/olake) - Open-source Kafka to Apache Iceberg sink with checkpointed, parallel consumption, alongside CDC from Postgres, MySQL, MongoDB, Oracle and SQL Server. Written in Go.
+- [OLake](https://github.com/datazip-inc/olake-go) - Open-source Kafka to Apache Iceberg sink with checkpointed, parallel consumption, alongside CDC from Postgres, MySQL, MongoDB, Oracle and SQL Server. Written in Go.
 - [KafScale](https://github.com/KafScale/platform) - Apache 2.0 Kafka-compatible platform with stateless brokers that store data in S3, run by a Kubernetes operator.
 - [Kates](https://github.com/bmscomp/kates) - Performance testing, fault injection, and security auditing suite for Apache Kafka on Kubernetes with virtual-thread load engine, automated broker faults, zero-loss integrity verification, and CI quality gates.
 - [Keploy](https://github.com/keploy/keploy) - Records Kafka producer and consumer traffic as mocks for API and integration tests.
