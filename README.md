@@ -154,6 +154,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 - [Kates](https://github.com/bmscomp/kates) - Performance testing, fault injection, and security auditing suite for Apache Kafka on Kubernetes with virtual-thread load engine, automated broker faults, zero-loss integrity verification, and CI quality gates.
 - [Keploy](https://github.com/keploy/keploy) - Records Kafka producer and consumer traffic as mocks for API and integration tests.
 - [Timeplus Proton](https://github.com/timeplus-io/proton) - Streaming SQL engine in a single C++ binary that queries Kafka topics directly with SQL (windows, joins, materialized views) and writes results back to Kafka or ClickHouse; no JVM required.
+- [bus](https://github.com/korableg/bus) - Go event bus framework for Kafka with protobuf-typed producers and consumer groups, retries, batch handlers and automatic offset commits.
 
 ## Docker Compose
 - [Kafka Cluster Kraft Mode - DockerCompose](https://github.com/minhhungit/kafka-kraft-cluster-docker-compose) - Workable kafka cluster with kraft mode using docker-compose
