@@ -153,6 +153,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 - [KafScale](https://github.com/KafScale/platform) - Apache 2.0 Kafka-compatible platform with stateless brokers that store data in S3, run by a Kubernetes operator.
 - [Kates](https://github.com/bmscomp/kates) - Performance testing, fault injection, and security auditing suite for Apache Kafka on Kubernetes with virtual-thread load engine, automated broker faults, zero-loss integrity verification, and CI quality gates.
 - [Keploy](https://github.com/keploy/keploy) - Records Kafka producer and consumer traffic as mocks for API and integration tests.
+- [Timeplus Proton](https://github.com/timeplus-io/proton) - Streaming SQL engine in a single C++ binary that queries Kafka topics directly with SQL (windows, joins, materialized views) and writes results back to Kafka or ClickHouse; no JVM required.
 
 ## Docker Compose
 - [Kafka Cluster Kraft Mode - DockerCompose](https://github.com/minhhungit/kafka-kraft-cluster-docker-compose) - Workable kafka cluster with kraft mode using docker-compose
