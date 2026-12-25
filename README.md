@@ -164,5 +164,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 - [Alginte](https://www.alginte.com) - Self-hosted Kafka console with a visual Kafka Streams builder and SQL over topics. Proprietary, free Community edition
 - [Open.ChannelExtensions.Kafka](https://github.com/Open-NET-Libraries/Open.ChannelExtensions.Kafka) - .NET library built on Confluent.Kafka: consume a topic as a channel or async stream with back-pressure, keep a consumer running through failures, and share one producer that rebuilds itself after a fatal error.
 
+- [Karapace](https://github.com/Aiven-Open/karapace) - Open source Kafka REST proxy and schema registry, a drop-in replacement for Confluent Schema Registry and REST Proxy.
+
 ## Docker Compose
 - [Kafka Cluster Kraft Mode - DockerCompose](https://github.com/minhhungit/kafka-kraft-cluster-docker-compose) - Workable kafka cluster with kraft mode using docker-compose
