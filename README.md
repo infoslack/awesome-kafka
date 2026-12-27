@@ -163,6 +163,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 - [bus](https://github.com/korableg/bus) - Go event bus framework for Kafka with protobuf-typed producers and consumer groups, retries, batch handlers and automatic offset commits.
 - [Alginte](https://www.alginte.com) - Self-hosted Kafka console with a visual Kafka Streams builder and SQL over topics. Proprietary, free Community edition
 - [Open.ChannelExtensions.Kafka](https://github.com/Open-NET-Libraries/Open.ChannelExtensions.Kafka) - .NET library built on Confluent.Kafka: consume a topic as a channel or async stream with back-pressure, keep a consumer running through failures, and share one producer that rebuilds itself after a fatal error.
+- [ktea](https://github.com/jonas-grgt/ktea) - Kafka terminal client (TUI) in the style of k9s: browse and manage topics, consume records (text, JSON, Avro), consumer groups, Schema Registry and Kafka Connect across multiple clusters.
 
 ## Docker Compose
 - [Kafka Cluster Kraft Mode - DockerCompose](https://github.com/minhhungit/kafka-kraft-cluster-docker-compose) - Workable kafka cluster with kraft mode using docker-compose
