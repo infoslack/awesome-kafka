@@ -67,6 +67,7 @@ If you're not inclined to make PRs, you can tweet me at `@infoslack`
 
 - https://dev.to/kodkodmx/transactional-outbox-idempotent-kafka-consumers-in-spring-boot-4-4np3 - Transactional outbox + idempotent Kafka consumers in Spring Boot 4
 - https://app.tbx.ai/tutorials/streaming-systems/delivery-semantics - Delivery Semantics: at-most-once, at-least-once and exactly-once (acks, idempotent producers, offset commits)
+- [Kafka Consumer Lag Growing Despite More Consumers](https://devsaas.dev/blog/kafka-consumer-lag-increasing) - Why adding consumers stops helping past the partition count, and how to turn lag into a catch-up time estimate.
 
 ## Books
 
